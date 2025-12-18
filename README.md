@@ -13,6 +13,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+## About Me
+- 백엔드를 중심으로 서비스를 만드는 데 관심이 많습니다.
+- 배우는 것에 그치지 않고 최신 기술을 프로젝트에 적용하는 것을 좋아합니다.
+
 ## Server
 - Java, Python, Spring Boot, MySQL, PostgreSQL,Oracle, JPA, MyBatis, Redis, AWS, Docker, Github Actions,ElasticSearch
 -  Grafana, K6, Prometheus
