@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 배우는 것에 그치지 않고 최신 기술을 프로젝트에 적용하는 것을 좋아합니다.
 
 ## Server
-- Java, Python, Spring Boot, MySQL, PostgreSQL,Oracle, JPA, MyBatis, Redis, AWS, Docker, Github Actions,ElasticSearch
+- Java, Python, Spring Boot, MySQL, PostgreSQL, Oracle, JPA, MyBatis, Redis, AWS, Docker, Github Actions, ElasticSearch
 -  Grafana, K6, Prometheus
 -  Openlayers
 -  트래픽 관측 경험
